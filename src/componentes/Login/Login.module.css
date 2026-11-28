@@ -1,0 +1,74 @@
+.logincontainer {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.logincard {
+    width: 100%;
+    max-width: 450px;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.logincard h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #1f2937;
+}
+
+.loginform {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.loginform input {
+    padding: 12px;
+    font-size: 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.loginform input:focus {
+    border-color: #e8a97b;
+    box-shadow: 0 0 0 3px rgba(232, 169, 123, 0.2);
+}
+
+.loginform button {
+    background-color: #e8a97b;
+    color: #1f2937;
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.loginform button:hover {
+    background-color: #d9966a;
+}
+
+.registroLink {
+    margin-top: 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.registroLink a {
+    font-weight: 600;
+    text-decoration: none;
+    color: #d48b5d;
+}
+
+.registroLink a:hover {
+    text-decoration: underline;
+}

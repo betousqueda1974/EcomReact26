@@ -51,13 +51,6 @@ function GestionCupones() {
 
   const manejarEliminar = async (id) => {
 
-   /*  const confirmar = window.confirm(
-    "¿Desea eliminar este cupón? Esta acción no se puede deshacer.");
-
-    if (!confirmar) {
-      return;
-    } */
-
     const resultado = await Swal.fire({
       title: "¿Elimina el cupón?",
       text: "Esta acción no se puede deshacer.",

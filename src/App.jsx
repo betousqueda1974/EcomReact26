@@ -7,6 +7,9 @@ import ProductoDetalle from './componentes/Productos/ProductoDetalle/ProductoDet
 import Gestion from './componentes/Gestion/gestion';
 import Cart from './componentes/Cart/Cart';
 import GestionCupones from './componentes/Gestion/Cupones/GestionCupones';
+import Login from './componentes/Login/Login';
+import Registro from './componentes/Registro/Registro'
+import ProtectedRoute from './componentes/ProtectedRuta/ProtectedRuta';
 
 function App() {
 return (
@@ -30,12 +33,12 @@ return (
         path="/nosotros" element={<TarjetaEquipoContainer/>}
       />
 
-      <Route
-        path="/gestion" element={<Gestion/>}
+      <Route path="/gestion" element={
+        <ProtectedRoute rolesPermitidos={['admin']}> <Gestion /> </ProtectedRoute> }
       />
 
-      <Route
-        path="/gestioncupones" element={<GestionCupones/>}
+      <Route path="/gestioncupones" element={
+        <ProtectedRoute rolesPermitidos={['admin']}> <GestionCupones/> </ProtectedRoute> }
       />
 
       <Route
@@ -44,6 +47,14 @@ return (
 
       <Route
         path="/carrito" element={<Cart/>}
+      />
+
+      <Route
+        path="/login" element={<Login/>}
+      />
+
+      <Route
+        path="/registro" element={<Registro/>}
       />
 
       <Route
